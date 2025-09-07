@@ -1,0 +1,96 @@
+<html>
+<head>
+<title>application.properties</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #7a7e85;}
+.s1 { color: #bcbec4;}
+.s2 { color: #cf8e6d;}
+.s3 { color: #808080;}
+.s4 { color: #6aab73;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+application.properties</font>
+</center></td></tr></table>
+<pre><span class="s0"># Documenta??o oficial das propriedades do Spring Boot: https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html</span>
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># CONFIGURA??O DO SERVIDOR</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Define a porta na qual o servidor Spring Boot ir? escutar</span>
+<span class="s2">server.port</span><span class="s3">=</span><span class="s4">8080</span>
+
+<span class="s0"># Define o caminho base para as rotas da API</span>
+<span class="s2">server.servlet.context-path</span><span class="s3">=</span><span class="s4">/api</span>
+
+<span class="s0"># Define o nome da aplica??o para refer?ncia</span>
+<span class="s2">spring.application.name</span><span class="s3">=</span><span class="s4">smartmed</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># EM AMBIENTE DE PRODU??O, AS CONFIGURA??ES ABAIXO DEVEM SER COMENTADAS</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Inclui a mensagem de erro completa nas respostas, ?til para debug em desenvolvimento</span>
+<span class="s0"># server.error.include-message=always</span>
+
+<span class="s0"># Inclui o stacktrace completo nas respostas de erro, ?til para debug em desenvolvimento</span>
+<span class="s0"># server.error.include-stacktrace=always</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># CONFIGURA??ES DE CONEX?O COM O BANCO DE DADOS</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># URL de conex?o com o banco de dados H2 em mem?ria</span>
+<span class="s2">spring.datasource.url</span><span class="s3">=</span><span class="s4">jdbc:h2:mem:SmartMedDB</span>
+
+<span class="s0"># Define o driver de conex?o com o banco de dados H2</span>
+<span class="s2">spring.datasource.driverClassName</span><span class="s3">=</span><span class="s4">org.h2.Driver</span>
+
+<span class="s0"># Nome de usu?rio para acesso ao banco de dados</span>
+<span class="s2">spring.datasource.username</span><span class="s3">=</span><span class="s4">smartmed</span>
+
+<span class="s0"># Senha para o banco de dados (vazia neste caso)</span>
+<span class="s2">spring.datasource.password</span><span class="s3">=</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># CONFIGURA??O DO HIBERNATE DDL AUTO</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Define o comportamento do Hibernate para a cria??o do esquema do banco de dados</span>
+<span class="s0"># Op??es poss?veis: create, create-drop, validate, update, none</span>
+<span class="s2">spring.jpa.hibernate.ddl-auto</span><span class="s3">=</span><span class="s4">update</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># CONFIGURA??O DO DIALECT DO JPA</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Define o dialeto do JPA que ser? utilizado, neste caso para o banco de dados H2</span>
+<span class="s2">spring.jpa.database-platform</span><span class="s3">=</span><span class="s4">org.hibernate.dialect.H2Dialect</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># CONFIGURA??ES ESPEC?FICAS PARA O BANCO DE DADOS H2</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Ativa o console web do H2 para facilitar o acesso e visualiza??o do banco em mem?ria</span>
+<span class="s2">spring.h2.console.enabled</span><span class="s3">=</span><span class="s4">true</span>
+
+<span class="s0"># Define o caminho de acesso ao console do H2</span>
+<span class="s2">spring.h2.console.path</span><span class="s3">=</span><span class="s4">/h2</span>
+
+
+<span class="s0">############################################################################################</span>
+<span class="s0"># LOG DE COMANDOS SQL GERADOS PELO SPRING DATA</span>
+<span class="s0">############################################################################################</span>
+<span class="s0"># Exibe os comandos SQL gerados pelo Hibernate no log</span>
+<span class="s2">spring.jpa.properties.hibernate.show_sql</span><span class="s3">=</span><span class="s4">true</span>
+
+<span class="s0"># Formata os comandos SQL para facilitar a leitura no log</span>
+<span class="s2">spring.jpa.properties.hibernate.format_sql</span><span class="s3">=</span><span class="s4">true</span>
+
+</pre>
+</body>
+</html>
